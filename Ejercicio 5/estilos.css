@@ -1,0 +1,84 @@
+/* toda la página */
+body {
+    font-family: Times, serif;
+    font-size: 12px;
+    font-weight: normal;
+    color: black;
+    background-color: #E9ECFC;
+    width: 800px;
+    margin: auto;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    color: red;
+    text-align: center;
+}
+
+h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: darkblue;
+    text-align: right;
+    border-bottom: 1px solid darkblue;
+    clear: both; /* para que no se junte con las fotos */
+}
+
+/* lista de características */
+ol {
+    font-family: "Comic Sans MS", cursive;
+    font-size: 14px;
+    font-weight: normal;
+    color: blue;
+    background-color: #FCF89A;
+    border: 2px dashed black;
+    text-align: left;
+    width: 40%;
+    margin: 20px 0 20px 50px;
+    padding: 20px 50px;
+}
+
+/* fotos al lado del texto */
+.derecha {
+    float: right;
+    margin-left: 10px;
+}
+
+.izquierda {
+    float: left;
+    margin-right: 10px;
+}
+
+/* caja del precio */
+.precio {
+    background-color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    padding: 15px;
+}
+
+.rojo {
+    color: red;
+}
+
+.fotos {
+    text-align: center;
+}
+
+/* enlace */
+a:link {
+    color: purple;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+    text-decoration: none;
+}

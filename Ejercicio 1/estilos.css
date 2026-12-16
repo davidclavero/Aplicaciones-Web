@@ -1,0 +1,22 @@
+/* estilo de toda la página */
+body {
+    font-family: Verdana, sans-serif;
+    font-size: 12px;
+    font-weight: normal;
+    color: darkblue;
+    background: url("imagenes/fondo.jpg");
+}
+
+/* título principal */
+h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    color: darkred;
+}
+
+/* subtítulo */
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+}

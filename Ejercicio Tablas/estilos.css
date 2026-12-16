@@ -1,0 +1,39 @@
+table {
+    font-family: Times, serif;
+    font-size: 12px;
+    font-weight: normal;
+    color: black;
+    margin: auto;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+}
+
+/* título de la tabla */
+caption {
+    font-family: Arial, sans-serif;
+    font-size: 36px;
+    color: green;
+    text-align: center;
+    padding: 10px;
+}
+
+th {
+    background-color: #FCFFBD;
+    color: #C9B824; /* amarillo oscuro */
+    border-bottom: 2px solid #ccc;
+    padding: 12px 20px;
+}
+
+td {
+    padding: 10px 15px;
+}
+
+/* colores de las filas */
+.clara {
+    background-color: #EFF4FB;
+}
+
+.oscura {
+    background-color: #DBE5F3;
+}

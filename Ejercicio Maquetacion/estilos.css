@@ -1,0 +1,99 @@
+/* la rejilla de la página */
+body {
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    grid-template-areas:
+        "cabecera cabecera"
+        "menu     lateral"
+        "seccion  lateral"
+        "pie      pie";
+    margin: 0;
+    font-family: Verdana, sans-serif;
+}
+
+header {
+    grid-area: cabecera;
+    text-align: center;
+}
+
+header h1 {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 5px 20px;
+    font-weight: normal;
+}
+
+nav {
+    grid-area: menu;
+    background-color: darkgreen;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 8px 12px;
+    color: #E6FF99;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: green;
+}
+
+section {
+    grid-area: seccion;
+    background-color: #D4F4A6;
+    padding: 20px 40px;
+}
+
+section h1 {
+    text-align: center;
+    color: #556B2F;
+    font-size: 24px;
+}
+
+article h2 {
+    color: indigo;
+    font-size: 16px;
+}
+
+p.texto {
+    background-color: white;
+    border: 2px solid turquoise;
+    padding: 15px;
+    font-size: 14px;
+}
+
+aside {
+    grid-area: lateral;
+    background-color: #F6CDF2;
+    padding: 20px 10px;
+}
+
+/* caja del anuncio */
+div#publicidad {
+    background-color: white;
+    border: 2px solid blue;
+    padding: 10px;
+    font-size: 13px;
+}
+
+footer {
+    grid-area: pie;
+    background-color: #BDF0F6;
+    text-align: center;
+    color: blue;
+    font-size: 12px;
+    padding: 10px;
+}
+
+footer a {
+    color: green;
+}

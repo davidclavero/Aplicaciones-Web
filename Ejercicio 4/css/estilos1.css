@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8e8e8;
+}
+
+/* título */
+h1 {
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+    color: darkblue;
+    background-color: white;
+    border-top: 2px solid royalblue;
+    border-bottom: 2px solid royalblue;
+}
+
+/* caja del menú */
+nav {
+    overflow: hidden;
+    width: 180px;
+    margin-left: 20px;
+    padding: 10px;
+    background-color: #f5adad;
+    border: 3px solid darkred;
+    border-radius: 25px;
+    box-shadow: 3px 3px 6px black;
+}
+
+nav ul {
+    list-style-type: circle;
+    /* imagen en vez de círculos (subir nota) */
+    list-style-image: url("../imagenes/carpeta.gif");
+    margin: 0 10px 0 10px;
+    padding-left: 20px;
+}
+
+nav ul li {
+    margin: 20px 0;
+}
+
+/* enlaces, siempre en este orden */
+a:link {
+    color: blue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:visited {
+    color: blue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+}

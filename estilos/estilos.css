@@ -1,0 +1,72 @@
+/* Estilo de etiqueta body: letra Verdana 12px, margen 20px y fondo azul claro */
+body {
+    font-family: Verdana;
+    font-size: 12px;
+    font-weight: normal;
+    color: black;
+    margin: 20px;
+    background-color: #DFF5FD;
+}
+
+/* Estilo de etiqueta h1: Arial 36px, azul oscuro, centrado, fondo blanco y borde fino arriba y abajo */
+h1 {
+    font-family: Arial;
+    font-size: 36px;
+    font-weight: bold;
+    color: #000080;
+    text-align: center;
+    background-color: white;
+    border-top: thin solid #3366CC;
+    border-bottom: thin solid #3366CC;
+    margin: 20px auto;
+}
+
+/* Estilo de etiqueta h2: tamaño 16px y negrita */
+h2 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Clase para las palabras en rojo (Times New Roman, 14px, negrita) */
+.TimesRojo {
+    font-family: "Times New Roman";
+    font-size: 14px;
+    font-weight: bold;
+    color: red;
+}
+
+/* Clase para las palabras en verde (Times New Roman, 14px, negrita) */
+.TimesVerde {
+    font-family: "Times New Roman";
+    font-size: 14px;
+    font-weight: bold;
+    color: green;
+}
+
+/* Capa id para Datos Personales: fondo rosa, bordes redondeados y sombra */
+#recuadro {
+    background-color: #F5A9A9;
+    font-size: 14px;
+    color: #74030A;
+    font-family: Arial, Times, sans-serif;
+    border: solid 3px;
+    padding: 15px;
+    margin: 20px auto 20px auto;
+    width: 50%; /* porcentaje para que se adapte a la resolución */
+    border-radius: 25px; /* borde redondeado */
+    box-shadow: 2px 2px 5px black; /* sombra */
+}
+
+/* Capa id para Formación Académica: igual que la anterior pero azul y con borde punteado */
+#recuadro2 {
+    background-color: #9FD5FB;
+    font-size: 14px;
+    color: #000080;
+    font-family: Arial, Times, sans-serif;
+    border: dotted 3px #000080;
+    padding: 15px;
+    margin: 20px auto 20px auto;
+    width: 50%;
+    border-radius: 25px;
+    box-shadow: 2px 2px 5px black;
+}
